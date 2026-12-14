@@ -7,6 +7,12 @@ Para regenerarlos hacen falta Python, Google Chrome y la fuente Archivo instalad
 
 Datos de calles: © colaboradores de OpenStreetMap, licencia ODbL.
 
+Láminas de análisis: comparan la misma letra en varias placas (PDF en A3).
+  python -m pip install opencv-python numpy openpyxl
+  python laminas/laminas.py --en-blanco   -> ../06-tipografia/analisis/lamina-en-blanco.pdf
+  python laminas/laminas.py               -> ../06-tipografia/analisis/laminas-analisis.pdf (necesita letras.json)
+Cómo se apuntan las letras en letras.json: está explicado al principio del script.
+
 Documentos en Word: salen de los textos de la carpeta textos.
   python -m pip install python-docx
   python word.py             -> rehace los Word cuyo texto haya cambiado
