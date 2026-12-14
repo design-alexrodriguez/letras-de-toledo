@@ -1,0 +1,14 @@
+Scripts y datos con los que se hacen el kit de campo (PDF) y el Excel. No hace falta tocarlos para usar el proyecto.
+
+Para regenerarlos hacen falta Python, Google Chrome y la fuente Archivo instalada. Desde esta carpeta:
+  python -m pip install openpyxl pymupdf networkx
+  python kit/build.py     -> ../03-campo/kit-de-campo.pdf
+  python kit/xl.py        -> ../03-campo/inventario-placas.xlsx   (si ya existe, crea inventario-placas-nuevo.xlsx y no toca el tuyo)
+
+Datos de calles: © colaboradores de OpenStreetMap, licencia ODbL.
+
+Documentos en Word: salen de los textos de la carpeta textos.
+  python -m pip install python-docx
+  python word.py             -> rehace los Word cuyo texto haya cambiado
+  python word.py --cambios   -> enseña lo corregido a mano en los Word
+Si un Word se ha tocado a mano, no lo sobrescribe.

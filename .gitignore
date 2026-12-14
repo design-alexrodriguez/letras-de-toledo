@@ -1,0 +1,10 @@
+# Material ajeno con derechos: se queda solo en el ordenador
+01-investigacion/fuentes-pdf/
+04-fotos-archivo/referencia-blogs-no-publicar/
+
+# Archivos temporales
+__pycache__/
+_herramientas/kit/kit.html
+~$*
+Thumbs.db
+desktop.ini
