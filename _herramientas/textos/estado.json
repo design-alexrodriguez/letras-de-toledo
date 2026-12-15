@@ -126,8 +126,14 @@
   "paginas": {}
  },
  "LEEME.md": {
-  "texto": "5978b1d957225dc915ef7581ca9bb83f10f73fd143b1d1eac3c2aa3f5afde8af",
-  "word": "b994d3ed855a517ee1a4c293fbc3330e29c65fbecca596824ddfc71b2ed7831c",
+  "texto": "855723029d25b5b082130d1fcc56805bcde719133a579bbc9143c07fb64c8f69",
+  "word": "ecfb524d0c35d779399bb29391c30d54c8edd38641884f82512572aadca94d3d",
+  "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
+  "paginas": {}
+ },
+ "08-chatgpt/instrucciones-chatgpt.md": {
+  "texto": "01b893eba58d7230e94c9b2d38a777e75e0495fb4a5be1be2cbf9ce98ebaca98",
+  "word": "698d9b2898ee52b15a705b385e6917f1e62faa6187fa2039c6b7daa6f8c5751c",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {}
  }

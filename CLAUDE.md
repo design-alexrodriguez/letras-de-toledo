@@ -68,5 +68,6 @@ Cada documento tiene dos versiones: el Word, que se lee, y el texto (`.md`), con
 - `03-campo/inventario-placas.xlsx` se rellena a mano: no regenerarlo encima. Mirar antes si tiene datos.
 - `03-campo/kit-de-campo.pdf` se genera con `_herramientas` (instrucciones en su `LEEME.txt`). Los cambios se hacen en el script, no en el PDF.
 - `06-tipografia/analisis/laminas-analisis.pdf` se genera con `_herramientas/laminas/laminas.py` a partir de `letras.json`, solo con fotos propias. Las pruebas con fotos de blogs se quedan en `referencia-blogs-no-publicar`.
+- `08-chatgpt/notas` recoge lo que trae ChatGPT. Comprobar cada fuente antes de pasarla a un documento, y apuntar en el documento que la encontró ChatGPT. Sus reglas están en `08-chatgpt/instrucciones-chatgpt.docx`: si cambian las de este archivo, cambiarlas también allí.
 - Al crear o mover un documento, actualizar `_herramientas/textos/LEEME.md`. `word.py` se para si encuentra un enlace roto.
 - Algunos PDF son escaneados y no tienen texto: hay que leerlos como imagen. Que una búsqueda no encuentre algo en ellos no significa que no esté.

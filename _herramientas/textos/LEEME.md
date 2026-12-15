@@ -15,6 +15,7 @@ Todo está en esta carpeta. Para pasarlo a otro ordenador, cópiala entera.
 | **05-correos** | [Correos para enviar](05-correos/correos.md) y contactos |
 | **06-tipografia** | [Lámina de análisis en blanco](../../06-tipografia/analisis/lamina-en-blanco.pdf), para comparar la misma letra en varias placas. Aquí irán también los vectores y la fuente |
 | **07-especimen** | Vacía: aquí irá la maquetación |
+| **08-chatgpt** | [Instrucciones para ChatGPT](08-chatgpt/instrucciones-chatgpt.md) y, en `notas`, lo que traiga ChatGPT, pendiente de comprobar |
 | **CLAUDE.md** | [Reglas del proyecto](../../CLAUDE.md) que Claude Code lee al abrir esta carpeta |
 | **_herramientas** | Los textos de trabajo de los que salen los Word, y los scripts del kit. No hace falta abrirla |
 
