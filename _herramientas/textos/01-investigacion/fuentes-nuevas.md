@@ -33,7 +33,7 @@ Ampliación del [dosier](dosier-investigacion.md). Solo se da por leído lo que 
   - **no fija tipo de letra ni color**. Los modelos que cita se refieren a la colocación y al registro; no se han encontrado dibujados.
 - **Antes, en Madrid** (Real Orden de 20-10-1833, citada por Román Morales): números pares en azulejo encarnado con tinta negra e impares en amarillo con tinta azul. No consta que se aplicara en Toledo.
 - **Consorcio de Toledo**, [«Mil puertas tabicadas»](https://consorciotoledo.com/blog-adarve/mil-puertas-tabicadas/) (José María Gutiérrez Arias): una puerta tapiada de la bajada del Pozo Amargo se conoce por su «azulejo municipal con el número de gobierno». Da también otro número antiguo en la plaza del Pozo Amargo. No los fecha. **Añadir a la ruta de campo.**
-- **«Asegurada de incendios»:** la sociedad de Madrid (1822) obligaba a poner «una tarjeta o azulejo» en la casa ([Emergencias Madrid](https://emergenciasmadrid.com/historia/)). No se ha encontrado nada escrito sobre Toledo, pero en las fotos de hacia 1980 salen 9 placas como esta y al menos 6 de una aseguradora local, **«La Toledana»**, con el águila de la ciudad ([detalle](../04-fotos-archivo/portadas-1980.md)).
+- **«Asegurada de incendios»:** la sociedad de Madrid (1822) obligaba a poner «una tarjeta o azulejo» en la casa ([Emergencias Madrid](https://emergenciasmadrid.com/historia/)). No se ha encontrado nada escrito sobre Toledo, pero en las fotos de hacia 1980 salen 11 placas como esta y al menos 6 de una aseguradora local, **«La Toledana»**, con el águila de la ciudad ([detalle](../04-fotos-archivo/portadas-1980.md)).
 
 ## 3. Otras ciudades
 

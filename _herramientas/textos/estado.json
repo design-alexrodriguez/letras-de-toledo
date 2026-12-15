@@ -6,8 +6,8 @@
   "paginas": {}
  },
  "01-investigacion/dosier-investigacion.md": {
-  "texto": "397455aa8ae59cf357a7b75ea16fd987ffbc4b249e5443dbf8b39b6af08c82ff",
-  "word": "90fa94beecf91c24b6bec8ed965b551d64b82dd414f274230c5196c7db9344ea",
+  "texto": "d34978bd09eff1f4ba58c9beb33e194a2845ac3e2aba596918388b0182d74554",
+  "word": "e141fa1abaaad7ed9f8717e846d6d2190a30ad3cceafe7ab6588b953ba33e192",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {
    "m_1_la_idea_en_una_frase_f3f7c": 1,
@@ -57,8 +57,8 @@
   }
  },
  "01-investigacion/fuentes-nuevas.md": {
-  "texto": "4d7d8a0e6d85d35683775d41a561c3bf4ff9ef757ddecf1eb1d5981302967f84",
-  "word": "30f2fdcbd4cf1c58fcc7c21a508a4226935ebf4cbc64f211bb38acc678e15a2a",
+  "texto": "1de8542decbf826872782b2d56b78d38b7d30cb96a69e846689b772037dd0280",
+  "word": "fa5275a9371eaee109d8965e27e3abe13043658f0f14c4b104bcf59ed79a6c12",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {
    "m_1_la_pista_principal_letras_de_943be": 1,
@@ -108,16 +108,24 @@
   }
  },
  "04-fotos-archivo/fotos-archivo.md": {
-  "texto": "e55f61b4376b5175b1b9a747440077dadf8eb66c1ae73c311abb7d4c1d8105ce",
-  "word": "18701d720ea4b678e270843450db2b34bf9c5434153bdd23c7b2ee9d4ef042fe",
+  "texto": "b5ab95ab030ce756e29e41960b48401744e56a918c8bbed23020b02247dca5db",
+  "word": "9a55678dfd3077f960ae097e00325f114ab40fb7ad167a6974585b5e0c4c6af1",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {}
  },
  "04-fotos-archivo/portadas-1980.md": {
-  "texto": "3210ed683fb53e3039834214e351227582c31ad6f14d1b7c7710439f817b56c1",
-  "word": "6e05b6e74a34c92cbb1d7b78d23572a9f0a4f93680cece30c21bd64b3afaff44",
+  "texto": "68a0f09b55f4106889ff982f5224499fdc6ebbbafccff59669fb08d9f1c7fb27",
+  "word": "f46a0136bafdd654612cfec0380c890405177639994c98360771cc8e2598d04b",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
-  "paginas": {}
+  "paginas": {
+   "m_lo_esencial_a16c7": 1,
+   "m_el_modelo_de_numero_con_aguila_67571": 1,
+   "m_la_placa_de_calle_callejon_de__352c4": 5,
+   "m_placas_de_seguros_8ea8c": 5,
+   "m_otros_rotulos_0e4cd": 7,
+   "m_uso_0f632": 7,
+   "m_sin_ver_9_425df": 7
+  }
  },
  "05-correos/correos.md": {
   "texto": "c07e44536104fcf21b7289073792ab7ab9277bc64413a91f420baa955894f80e",

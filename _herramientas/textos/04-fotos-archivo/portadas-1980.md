@@ -1,17 +1,17 @@
 # Portadas de casas, hacia 1980
 
-Archivo Municipal de Toledo, 0000011425 a 0000011573: 149 fotos de puertas, por calle y número. La ficha dice que las donó su autor, Vicente López Ballesteros, y que «se datan hacia 1980». Consulta: 14-12-2026.
+Archivo Municipal de Toledo, 0000011425 a 0000011573: 149 fotos de puertas, por calle y número. La ficha dice que las donó su autor, Vicente López Ballesteros, y que «se datan hacia 1980». Consulta: 14-12-2026 y 15-12-2026.
 
-**He mirado 111 de 149.** Las otras 38 no se han podido bajar: el servidor respondió 403 y paré. Están listadas al final.
+**He mirado 140 de 149.** El 14-12-2026 vi 111; las otras 38 dieron 403. El 15-12-2026 se reintentó con el mismo script: bajaron 29 y 9 dieron error 502 (un error del servidor, no un bloqueo), dos veces cada una. No se ha vuelto a intentar. Las 9 están listadas al final.
 
 Lo que se lee aquí lo he leído yo al ampliar copias de unos 960 px. Si no se lee, lo digo.
 
 ## Lo esencial
 
-1. **La marca de los números es un águila bicéfala, no «N.º».** Antes lo había leído mal. Es el emblema de la ciudad, arriba a la izquierda. Aparece en 64 fotos.
+1. **La marca de los números es un águila bicéfala, no «N.º».** Antes lo había leído mal. Es el emblema de la ciudad, arriba a la izquierda. Aparece en 78 fotos.
 2. **Están las diez cifras, del 0 al 9, en el mismo modelo.** A las placas de calle les faltan casi todos los números: esta serie puede cubrir ese hueco, como familia aparte.
 3. **Hay una aseguradora local: «La Toledana».** Su placa lleva el águila grande y el texto en círculo. No he encontrado ninguna fuente que hable de ella.
-4. **No se lee ninguna placa de calle** en las fotos vistas.
+4. **Hay una placa de calle: la del callejón de los Dos Codos** (0000011468). Es la única en las 140 fotos vistas. Tiene la misma leyenda que una foto de blog de 2011: puede ser la misma pieza (hipótesis). Detalle abajo.
 
 ## El modelo de número con águila
 
@@ -32,6 +32,7 @@ Placa apaisada clara, filete oscuro, águila pequeña arriba a la izquierda y ci
 | **5** | 5. | cuesta del Corchete, 5 | [0000011460](https://descargasarchivo.toledo.es/viewer.vm?id=0000011460) | [copia](../../../04-fotos-archivo/1980ca-cuesta-corchete-5-amt-0000011460.jpg) |
 | **6** | 6. | calle Cristo de la Calavera, 1 | [0000011462](https://descargasarchivo.toledo.es/viewer.vm?id=0000011462) | [copia](../../../04-fotos-archivo/1980ca-calle-cristo-calavera-1-amt-0000011462.jpg) |
 | **6** | 36 | calle de las Bulas, 40 | [0000011446](https://descargasarchivo.toledo.es/viewer.vm?id=0000011446) | [copia](../../../04-fotos-archivo/1980ca-calle-bulas-40-amt-0000011446.jpg) |
+| **7** | 7. **La mejor de la serie:** primer plano, de frente; se ven bien el águila, el filete y el punto | bajada del Pozo Amargo, 7 | [0000011514](https://descargasarchivo.toledo.es/viewer.vm?id=0000011514) | [copia](../../../04-fotos-archivo/1980ca-bajada-pozo-amargo-7-amt-0000011514.jpg) |
 | **7** | 7. | calle Abdón de Paz, 7 | [0000011427](https://descargasarchivo.toledo.es/viewer.vm?id=0000011427) | [copia](../../../04-fotos-archivo/1980ca-calle-abdon-paz-7-amt-0000011427.jpg) |
 | **8** | 8. | calle de San Torcuato, 8 | [0000011549](https://descargasarchivo.toledo.es/viewer.vm?id=0000011549) | [copia](../../../04-fotos-archivo/1980ca-calle-san-torcuato-8-amt-0000011549.jpg) |
 | **8** | 8. | plaza Amador de los Ríos, 7 | [0000011439](https://descargasarchivo.toledo.es/viewer.vm?id=0000011439) | [copia](../../../04-fotos-archivo/1980ca-plaza-amador-rios-7-amt-0000011439.jpg) |
@@ -40,7 +41,7 @@ Placa apaisada clara, filete oscuro, águila pequeña arriba a la izquierda y ci
 
 ### Todos los leídos
 
-En **27 casas** el número de la placa no coincide con el de la ficha (marcadas con ≠). No sé si cambió la numeración o si la ficha usa otra. En la calle, busca por la puerta, no por el número.
+En **31 casas** el número de la placa no coincide con el de la ficha (marcadas con ≠). No sé si cambió la numeración o si la ficha usa otra. En la calle, busca por la puerta, no por el número.
 
 | Casa (ficha) | En la placa | | Foto |
 |---|---|---|---|
@@ -82,10 +83,12 @@ En **27 casas** el número de la placa no coincide con el de la ficha (marcadas 
 | callejón de Menores, 3 | 5. | ≠ | [0000011481](https://descargasarchivo.toledo.es/viewer.vm?id=0000011481) |
 | callejón de Menores, 10 | 12 | ≠ | [0000011482](https://descargasarchivo.toledo.es/viewer.vm?id=0000011482) |
 | calle de la Merced, 3 | 3. |  | [0000011483](https://descargasarchivo.toledo.es/viewer.vm?id=0000011483) |
+| plaza de la Merced, 5 | 8. | ≠ | [0000011484](https://descargasarchivo.toledo.es/viewer.vm?id=0000011484) |
 | callejón de Juan Bautista Monegro, 4 | 4. |  | [0000011485](https://descargasarchivo.toledo.es/viewer.vm?id=0000011485) |
 | plaza de Montalbanes, 3 | 3 |  | [0000011486](https://descargasarchivo.toledo.es/viewer.vm?id=0000011486) |
 | calle del Nuncio Viejo, 10 | 10 |  | [0000011491](https://descargasarchivo.toledo.es/viewer.vm?id=0000011491) |
 | calle del Nuncio Viejo, 11 | 11 |  | [0000011492](https://descargasarchivo.toledo.es/viewer.vm?id=0000011492) |
+| calle Núñez de Arce, 5 | 5 |  | [0000011494](https://descargasarchivo.toledo.es/viewer.vm?id=0000011494) |
 | calle Núñez de Arce, 10 | 10 |  | [0000011496](https://descargasarchivo.toledo.es/viewer.vm?id=0000011496) |
 | calle Núñez de Arce, 16 | 18 | ≠ | [0000011497](https://descargasarchivo.toledo.es/viewer.vm?id=0000011497) |
 | calle de la Plata, 3 | 3. |  | [0000011500](https://descargasarchivo.toledo.es/viewer.vm?id=0000011500) |
@@ -93,21 +96,30 @@ En **27 casas** el número de la placa no coincide con el de la ficha (marcadas 
 | calle de la Plata, 20 | 20 |  | [0000011507](https://descargasarchivo.toledo.es/viewer.vm?id=0000011507) |
 | plaza de los Postes, 2 | 3. | ≠ | [0000011511](https://descargasarchivo.toledo.es/viewer.vm?id=0000011511) |
 | plaza de los Postes, 9 | 9 |  | [0000011512](https://descargasarchivo.toledo.es/viewer.vm?id=0000011512) |
+| bajada del Pozo Amargo, 7 | 7. (dos fotos: puerta y primer plano) |  | [0000011513](https://descargasarchivo.toledo.es/viewer.vm?id=0000011513), [0000011514](https://descargasarchivo.toledo.es/viewer.vm?id=0000011514) |
 | calle del Pozo Amargo, 10 | 10 |  | [0000011516](https://descargasarchivo.toledo.es/viewer.vm?id=0000011516) |
 | calle del Pozo Amargo, 20 | 20 |  | [0000011518](https://descargasarchivo.toledo.es/viewer.vm?id=0000011518) |
 | calle del Pozo Amargo, 25 | 33 | ≠ | [0000011519](https://descargasarchivo.toledo.es/viewer.vm?id=0000011519) |
+| calle Real, 1 | 1. |  | [0000011520](https://descargasarchivo.toledo.es/viewer.vm?id=0000011520) |
 | calle Real, 9 | 13 | ≠ | [0000011521](https://descargasarchivo.toledo.es/viewer.vm?id=0000011521) |
 | calle Real, 35 | 39 | ≠ | [0000011523](https://descargasarchivo.toledo.es/viewer.vm?id=0000011523) |
+| callejón del Salvador, 1 | 1. |  | [0000011528](https://descargasarchivo.toledo.es/viewer.vm?id=0000011528) |
 | plaza de San Agustín, 4 | 4. |  | [0000011529](https://descargasarchivo.toledo.es/viewer.vm?id=0000011529) |
 | calle de San Bartolomé, 4 | 2. | ≠ | [0000011530](https://descargasarchivo.toledo.es/viewer.vm?id=0000011530) |
 | calle de San Ildefonso, 4 | 4 |  | [0000011535](https://descargasarchivo.toledo.es/viewer.vm?id=0000011535) |
 | calle de San Juan de la Penitencia, 15 | 15 |  | [0000011537](https://descargasarchivo.toledo.es/viewer.vm?id=0000011537) |
 | plaza de San Justo, 2 | 5 | ≠ | [0000011539](https://descargasarchivo.toledo.es/viewer.vm?id=0000011539) |
+| plaza de San Nicolás, 3 | 5 | ≠ | [0000011544](https://descargasarchivo.toledo.es/viewer.vm?id=0000011544) |
 | calle de San Pablo, 2 | 2. |  | [0000011545](https://descargasarchivo.toledo.es/viewer.vm?id=0000011545) |
+| calle de Santo Tomé, 2 | 6. | ≠ | [0000011546](https://descargasarchivo.toledo.es/viewer.vm?id=0000011546) |
+| calle de San Torcuato, 7 | 7. |  | [0000011547](https://descargasarchivo.toledo.es/viewer.vm?id=0000011547) |
 | calle de San Torcuato, 8 | 8. |  | [0000011549](https://descargasarchivo.toledo.es/viewer.vm?id=0000011549) |
 | calle de Santa Isabel, 22 | 22 |  | [0000011555](https://descargasarchivo.toledo.es/viewer.vm?id=0000011555) |
 | calle de Santa Isabel, 24 | 24 |  | [0000011556](https://descargasarchivo.toledo.es/viewer.vm?id=0000011556) |
+| calle de Santa Úrsula, 9 | 9. Encima, un «5» pintado dentro de un óvalo: un número anterior |  | [0000011566](https://descargasarchivo.toledo.es/viewer.vm?id=0000011566) |
 | calle de Santa Úrsula, 22 | 18 | ≠ | [0000011567](https://descargasarchivo.toledo.es/viewer.vm?id=0000011567) |
+| calle de la Sillería, 8 | 8. |  | [0000011568](https://descargasarchivo.toledo.es/viewer.vm?id=0000011568) |
+| calle Sixto Ramón Parro, 7 | 9 (muy claro, se ve mal) | ≠ | [0000011570](https://descargasarchivo.toledo.es/viewer.vm?id=0000011570) |
 
 ### Otros modelos
 
@@ -117,6 +129,26 @@ En **27 casas** el número de la placa no coincide con el de la ficha (marcadas 
 - **calle del Locum, 16** ([0000011480](https://descargasarchivo.toledo.es/viewer.vm?id=0000011480)): «18» en el que no distingo águila.
 - **corredorcillo de San Bartolomé, 4** ([0000011531](https://descargasarchivo.toledo.es/viewer.vm?id=0000011531)): «11» claro sobre fondo oscuro, moderno.
 - **plaza Amador de los Ríos, 4** ([0000011438](https://descargasarchivo.toledo.es/viewer.vm?id=0000011438)): un «5», demasiado oscuro para ver el modelo.
+- **calle de la Vida Pobre, 7** ([0000011573](https://descargasarchivo.toledo.es/viewer.vm?id=0000011573)): un «1» alto y estrecho sin águila, con letras pequeñas al pie, a la derecha, que no se leen. No coincide con la ficha.
+- **calle de Santa Úrsula, 9** ([0000011566](https://descargasarchivo.toledo.es/viewer.vm?id=0000011566)): además del «9.» con águila, un «5» pintado en un óvalo, más antiguo.
+- **calle del Pozo Amargo, 5** ([0000011515](https://descargasarchivo.toledo.es/viewer.vm?id=0000011515)) y **plaza de San Vicente, 4** ([0000011552](https://descargasarchivo.toledo.es/viewer.vm?id=0000011552)): placa con águila, pero la cifra está borrada o quemada por la luz. No se lee.
+- **plaza de San Vicente, 1** ([0000011550](https://descargasarchivo.toledo.es/viewer.vm?id=0000011550)): hay una placa pequeña encima de la puerta, quemada por la luz. No se ve ni el modelo ni la cifra.
+- **plaza de San Justo, 4** ([0000011541](https://descargasarchivo.toledo.es/viewer.vm?id=0000011541)): un «15.» grande tallado o pintado en la piedra del dintel, con remates, a la derecha del escudo. Debajo hay una inscripción que no se lee entera («…AÑO…»). No es del modelo municipal. [copia](../../../04-fotos-archivo/1980ca-plaza-san-justo-4-amt-0000011541.jpg)
+
+## La placa de calle: callejón de los Dos Codos
+
+**0000011468**, ficha «callejón de los Dos Codos, s/n». [Foto](https://descargasarchivo.toledo.es/viewer.vm?id=0000011468) · [copia](../../../04-fotos-archivo/1980ca-callejon-dos-codos-sn-amt-0000011468.jpg)
+
+Lectura propia de la foto (tipo 4):
+
+- **Texto:** «CALLEJ. / DE LOS DOS / CODOS.», en tres renglones. La D y la E del segundo renglón van muy juntas, parecen un nexo. No distingo la N volada detrás de «CALLEJ.» que se ve en la foto de 2011: la foto es pequeña.
+- **Pieza:** una sola, casi cuadrada, clara, en lo alto del muro, a la derecha de la fachada. No se ve orla. La foto es en blanco y negro: no se sabe el color de la letra.
+- **Letra:** mayúsculas romanas oscuras con remates y bastante contraste. Renglones apretados y algo irregulares: el segundo llega al borde. Parece pintada a mano, no en relieve.
+- **Punto** al final de «CALLEJ.» y de «CODOS.», como en los números de casa.
+
+En `_herramientas/placas.json` ya está esta placa, con el mismo texto, por una foto de 2011 del blog [retazosdetoledo.wordpress.com](https://retazosdetoledo.wordpress.com/azulejos-y-placas-de-calles/) (foto 28 de la serie; tipo 3): «azulejo cuadrado, letra azul a mano», con N volada y nexo DE. **Que sea la misma pieza es una hipótesis nuestra** (tipo 5): coincide el texto y el sitio, pero en esta foto no se ve el detalle. Si lo es, la placa ya estaba en su sitio hacia 1980.
+
+Sirve para el [dosier](../01-investigacion/dosier-investigacion.md) como pareja «antes / ahora»: misma placa en h. 1980, 2011 y la foto que se haga en el trabajo de campo.
 
 ## Placas de seguros
 
@@ -126,7 +158,8 @@ Mayúsculas estrechas con remates y mucho contraste. Son parientes de los númer
 
 | Casa (ficha) | Estado | Foto | Copia |
 |---|---|---|---|
-| plaza de Montalbanes, 3 | Entera. **La mejor** | [0000011486](https://descargasarchivo.toledo.es/viewer.vm?id=0000011486) | [copia](../../../04-fotos-archivo/1980ca-plaza-montalbanes-3-amt-0000011486.jpg) |
+| plaza de San Justo, 4 | **La más nítida:** primer plano del dintel, de frente; se leen bien todas las letras. Es la misma placa que 0000011540 | [0000011541](https://descargasarchivo.toledo.es/viewer.vm?id=0000011541) | [copia](../../../04-fotos-archivo/1980ca-plaza-san-justo-4-amt-0000011541.jpg) |
+| plaza de Montalbanes, 3 | Entera. La mejor de las fotos de puerta entera | [0000011486](https://descargasarchivo.toledo.es/viewer.vm?id=0000011486) | [copia](../../../04-fotos-archivo/1980ca-plaza-montalbanes-3-amt-0000011486.jpg) |
 | plaza de San Justo, 4 | Entera y de frente | [0000011540](https://descargasarchivo.toledo.es/viewer.vm?id=0000011540) | [copia](../../../04-fotos-archivo/1980ca-plaza-san-justo-4-amt-0000011540.jpg) |
 | calle Abdón de Paz, 5 | Entera, sobre el número 5 | [0000011425](https://descargasarchivo.toledo.es/viewer.vm?id=0000011425) | [copia](../../../04-fotos-archivo/1980ca-calle-abdon-paz-5-amt-0000011425.jpg) |
 | calle de los Descalzos, 18 | Entera, sobre el número 20 | [0000011466](https://descargasarchivo.toledo.es/viewer.vm?id=0000011466) |  |
@@ -134,7 +167,11 @@ Mayúsculas estrechas con remates y mucho contraste. Son parientes de los númer
 | calle Sixto Ramón Parro, 11 | Entera, pequeña | [0000011571](https://descargasarchivo.toledo.es/viewer.vm?id=0000011571) |  |
 | calle de las Bulas, 8 | Tapada en parte por cables | [0000011441](https://descargasarchivo.toledo.es/viewer.vm?id=0000011441) |  |
 | plaza de los Postes, 2 | Tercer renglón tapado. Encima, otro «3.» sin águila | [0000011511](https://descargasarchivo.toledo.es/viewer.vm?id=0000011511) |  |
+| plaza de la Merced, 5 | Entera, junto al número «8.» con águila: las dos placas en la misma foto | [0000011484](https://descargasarchivo.toledo.es/viewer.vm?id=0000011484) | [copia](../../../04-fotos-archivo/1980ca-plaza-merced-5-amt-0000011484.jpg) |
+| callejón del Salvador, 1 | Gastada; se lee «…DE INCENDIOS». Encima del «1.» con águila | [0000011528](https://descargasarchivo.toledo.es/viewer.vm?id=0000011528) |  |
 | calle Aljibes, 10 | Tapada en parte por la bajante | [0000011437](https://descargasarchivo.toledo.es/viewer.vm?id=0000011437) |  |
+
+Puede haber otra en calle Núñez de Arce, 5 ([0000011494](https://descargasarchivo.toledo.es/viewer.vm?id=0000011494)): placa clara de tres renglones, con la misma forma, a la izquierda del escudo. El texto no se lee.
 
 ### «La Toledana»
 
@@ -151,35 +188,22 @@ Puede haber dos más, muy gastadas, en calle de las Bulas, 23 ([0000011444](http
 
 **Pista sin confirmar:** Manuel María Herreros fundó con otros vecinos una sociedad de seguros mutuos contra incendios y fue su director y presidente en 1851 ([Diccionario Biográfico de Castilla-La Mancha](https://diccionariobiograficodecastillalamancha.es/biografias/manuel-maria-herreros-garoz-esteban/)). La biografía **no dice el nombre** de la sociedad: no consta que sea La Toledana.
 
+## Otros rótulos
+
+- **plaza de San Vicente, 3** ([0000011551](https://descargasarchivo.toledo.es/viewer.vm?id=0000011551)): panel de azulejos con marco oscuro, a la derecha de la puerta, cortado por el borde. Es comercial: letra de remate en tres renglones y dibujos encima y debajo. Solo se adivina «…TOL…» en el último renglón; el resto no se lee.
+- **travesía de Santa María la Blanca, s/n** ([0000011564](https://descargasarchivo.toledo.es/viewer.vm?id=0000011564)): inscripción tallada en el friso de la portada, en mayúsculas romanas grandes. Está muy gastada y no se lee.
+- **calle de la Sillería, 10** ([0000011569](https://descargasarchivo.toledo.es/viewer.vm?id=0000011569)): rótulo comercial «DELEGACIÓN» en el escaparate. Moderno, sin interés para la serie.
+
 ## Uso
 
 CC BY-NC-ND 4.0. Se pueden enseñar enteras, con crédito y sin uso comercial. **No publicar recortes ni retoques sin permiso.** Las copias de esta carpeta están sin tocar.
 
 Son fotos pequeñas: valen para reconocer el modelo, no para trazar la letra. Para eso hacen falta placas reales o copias en alta.
 
-## Sin ver (38)
+## Sin ver (9)
 
-- 0000011468: callejón de los Dos Codos, s/n
-- 0000011484: plaza de la Merced, 5
-- 0000011488: callejón de los Muertos, 5
-- 0000011494: calle Núñez de Arce, 5
-- 0000011513: bajada del Pozo Amargo, 7
-- 0000011514: bajada del Pozo Amargo, 7
-- 0000011515: calle del Pozo Amargo, 5
-- 0000011520: calle Real, 1
-- 0000011526: calle Recoletos, s/n
-- 0000011528: callejón del Salvador, 1
-- 0000011533: calle de San Cristóbal, 1
-- 0000011534: calle de San Cristóbal, 5
-- 0000011541: plaza de San Justo, 4
-- 0000011542: plaza de San Justo, 7
-- 0000011544: plaza de San Nicolás, 3
-- 0000011546: calle de Santo Tomé, 2
-- 0000011547: calle de San Torcuato, 7
-- 0000011548: calle de San Torcuato, 7
-- 0000011550: plaza de San Vicente, 1
-- 0000011551: plaza de San Vicente, 3
-- 0000011552: plaza de San Vicente, 4
+Error 502 el 15-12-2026. Antes, 403 el 14-12-2026.
+
 - 0000011553: travesía de las Gaitanas c/v a la plaza de San Vicente, 6
 - 0000011554: calle de Santa Clara, 1
 - 0000011557: plaza de Santa Isabel, 2
@@ -189,11 +213,3 @@ Son fotos pequeñas: valen para reconocer el modelo, no para trazar la letra. Pa
 - 0000011561: plaza de Santa Isabel, s/n
 - 0000011562: cuesta de Santa Leocadia, 2
 - 0000011563: cuesta de Santa Leocadia, 6
-- 0000011564: travesía de Santa María la Blanca, s/n
-- 0000011565: travesía de Santa María la Blanca, s/n
-- 0000011566: calle de Santa Úrsula, 9
-- 0000011568: calle de la Sillería, 8
-- 0000011569: calle de la Sillería, 10
-- 0000011570: calle Sixto Ramón Parro, 7
-- 0000011572: callejón de los Husillos, 2
-- 0000011573: calle de la Vida Pobre, 7

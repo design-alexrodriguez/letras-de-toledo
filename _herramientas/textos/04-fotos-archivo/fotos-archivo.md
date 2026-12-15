@@ -6,7 +6,7 @@ Consulta: 14-12-2026. «Se ve» es lo que he visto yo al abrir y ampliar la imag
 
 - **Tres rótulos de calle con texto legible**: Sinagoga (1905), Nuncio Viejo (1998) y Pedro Villaescusa (1955).
 - **Cuatro visibles con lectura parcial o nula**: calle de la Magdalena (h. 1915, se lee «CALLE»), Arco de la Sangre (h. 1915), Corral de Don Diego (1964) y muro junto a San Andrés (h. 1970). Las tres últimas no se leen.
-- **Números de casa con el águila bicéfala de la ciudad**, del mismo modelo, en seis calles entre 1964 y h. 1970 y en 64 fotos de h. 1980. Entre todas están las diez cifras. Interesan porque a la letra de las placas le faltan casi todos los números. Detalle en [Portadas de 1980](portadas-1980.md).
+- **Números de casa con el águila bicéfala de la ciudad**, del mismo modelo, en seis calles entre 1964 y h. 1970 y en 78 fotos de h. 1980. Entre todas están las diez cifras. Interesan porque a la letra de las placas le faltan casi todos los números. Detalle en [Portadas de 1980](portadas-1980.md).
 - **De la placa metálica esmaltada no hay ninguna foto segura.** La candidata más clara es la de Pedro Villaescusa, pero la foto no permite saber el material.
 - **Del cambio de 1956 no he encontrado ninguna foto segura** ni noticia de prensa. La placa del Corral de Don Diego es de ocho años después, pero no permite saber si es de aquella tanda.
 
@@ -17,7 +17,7 @@ Consulta: 14-12-2026. «Se ve» es lo que he visto yo al abrir y ampliar la imag
 | Archivo Municipal, Abelardo Linares | 761 del autor; 112 con calle, plaza o similar en el título | **91 de 91 seleccionadas** | 21 de las 112, descartadas por el título (catedral, Alcázar, patios…); las demás no son vistas de calle según el título |
 | Archivo Municipal, otros (1905, Alguacil, Aldus, 1998) | 423 títulos con calle o plaza; 231 elegidas | **23** | 208 de las elegidas en la primera tanda; las de 1964 a 1970 se vieron después (fila siguiente) |
 | Archivo Municipal, 1964 a 1970 (0000010080 a 0000010346) | 267; 112 con calles, plazas, puertas o fachadas | **111** | 0000010087, pórtico de Santo Domingo el Real (la descarga dio 403); 155 descartadas por el título (vistas lejanas, interiores, acuarelas…) |
-| Archivo Municipal, portadas de casas, h. 1980 (0000011425 a 0000011573) | 149 | **111** | 38: el servidor dio 403 y paré. Lista en [Portadas de 1980](portadas-1980.md) |
+| Archivo Municipal, portadas de casas, h. 1980 (0000011425 a 0000011573) | 149 | **140** | 9: dieron 403 el 14-12-2026 y 502 el 15-12-2026. Lista en [Portadas de 1980](portadas-1980.md) |
 | AHP Toledo, Casa Rodríguez (Patrimonio Digital CLM) | 454 al buscar «Toledo calle»; 319 tras filtrar | **98 imágenes**, de unas 100 fichas | unas 220 fichas filtradas |
 | Toledo Olvidado (solo como buscador) | 474 entradas listadas | 76 páginas descargadas y buscadas por texto, sin mirar sus fotos | el resto |
 | Wikimedia Commons | 600 archivos listados | 0 | todos |
@@ -124,7 +124,7 @@ Pedir además que aclaren la licencia.
 ## Qué falta
 
 - Ver el resto de fotos municipales pendientes. Primero las de Alguacil h. 1885 (0000001389 a 0000001416). Las de 1964 a 1970 ya están vistas.
-- Ver las 38 portadas de h. 1980 que no se bajaron. Muchas son de San Vicente, Santa Isabel y San Torcuato. La lista está en [Portadas de 1980](portadas-1980.md).
+- Ver las 9 portadas de h. 1980 que no se bajaron. Casi todas son de Santa Isabel y Santa Leocadia. La lista está en [Portadas de 1980](portadas-1980.md).
 - Terminar Casa Rodríguez, el fondo con más opciones para la placa metálica.
 - Consultar IPCE, BNE, Diputación, Escobar y Commons.
 - Comprobar dónde está la calle de Pedro Villaescusa: no he verificado si cae dentro del casco.

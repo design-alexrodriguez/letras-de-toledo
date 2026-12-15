@@ -246,7 +246,7 @@ Hecho sobre fotos de blogs y Commons, no en la calle. Lista completa: hoja «Pla
 
 ### Números y placas de seguros (fotos de h. 1980)
 
-Las portadas fotografiadas por Vicente López Ballesteros muestran un mismo modelo de número de casa, con el águila bicéfala de la ciudad, y las diez cifras. Coincide con la serie de **1955 del taller de Vicente Quismondo** ([comparación](vicente-quismondo.md#los-números-de-1955)). También placas de «Asegurada de incendios» y de una aseguradora llamada «La Toledana». Vistas 111 de 149. Lecturas, fotos y límites en [Portadas de 1980](../04-fotos-archivo/portadas-1980.md).
+Las portadas fotografiadas por Vicente López Ballesteros muestran un mismo modelo de número de casa, con el águila bicéfala de la ciudad, y las diez cifras. Coincide con la serie de **1955 del taller de Vicente Quismondo** ([comparación](vicente-quismondo.md#los-números-de-1955)). También placas de «Asegurada de incendios» y de una aseguradora llamada «La Toledana». Vistas 140 de 149. Lecturas, fotos y límites en [Portadas de 1980](../04-fotos-archivo/portadas-1980.md).
 
 ---
 
