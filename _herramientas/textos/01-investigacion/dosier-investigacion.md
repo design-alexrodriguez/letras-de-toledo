@@ -19,7 +19,7 @@ La fuente principal es **Julio Porres Martín-Cleto, *Toledo y sus calles. Notas
 
 | Generación | Época | Cómo son | Fuente |
 |---|---|---|---|
-| **1** | Finales del s. XVIII y principios del XIX | Azulejos cuadrados, «realizados en tinta azul claro». El más antiguo fechable está en el edificio del Nuncio Nuevo (terminado en 1793) y otro en la portada de la Capilla de Palacio (época de Lorenzana). | Porres |
+| **1** | Finales del s. XVIII y principios del XIX | Azulejos cuadrados, «realizados en tinta azul claro». El más antiguo fechable está en el edificio del Nuncio Nuevo (terminado en 1793) y otro en la portada de la Capilla de Palacio (época de Lorenzana). En 1811 el encargo se da al alfarero José Antonio Garrido; no consta que las placas conservadas sean suyas. | Porres; González Martín (2023) |
 | **2** | Siglo XIX | Rótulos «con letras negras en realce sobre fajas cerámicas independientes». Ejemplos: al comienzo de la calle del Barco (apareció bajo el revoco) y de la calle de la Trinidad. | Porres |
 | **3** | Siglo XX | Placas metálicas esmaltadas, «bastante antiestéticas». | Porres |
 | **4** | 1956 | Las metálicas se sustituyen «por los excelentes azulejos actuales». Porres no dice quién los hizo. | Porres |
@@ -29,8 +29,11 @@ La fuente principal es **Julio Porres Martín-Cleto, *Toledo y sus calles. Notas
 ### El debate 1793 / 1811
 - **Porres** data los primeros azulejos a finales del XVIII *por el edificio* donde está el más antiguo, no por un documento. Un azulejo de un edificio de 1793 pudo colocarse después (esto es una inferencia, no un dato).
 - **Nuria M.ª Franco Polo** (*NORBA Revista de Arte* XXXV, 2015, pp. 91-107) es la única fuente académica que da fecha con cita documental: en Toledo, la fabricación y colocación de azulejos al comienzo y final de cada calle y sobre las casas «tuvo que esperar hasta el 1 de julio de 1811», en plena Guerra de la Independencia, y por eso «parece que fueron realizados de peor calidad y muy sencillos». Remite a **F. Jiménez de Gregorio, *El Ayuntamiento de Toledo en la Guerra por la Independencia y su entorno, de 1809 a 1814*** (IPIET, 1984), p. 61. Ese libro no está en línea.
+- **Jesús González Martín** («Azulejos de propios o de censo», *Crónica Mozárabe* 106, septiembre de 2023, p. 16) da otras fechas y un nombre. El 5-V-1811 se divide la ciudad en cuarteles o barrios. El 30-V-1811 se acuerda poner un azulejo a la entrada y salida de cada calle y numerar las casas. Al día siguiente, la obra se da **«al alfarero José Antonio Garrido»**, que cobraría «tres reales por los azulejos de las calles y tres cuartos de real por el de los números». **No cita de dónde lo saca** (tipo 1, publicación sin nota). Encontrado por ChatGPT y comprobado en el PDF el 15-12-2026.
+- **Las dos fuentes no dicen lo mismo:** Franco Polo da el 1-VII-1811 y González Martín, el 30 y 31-V-1811. Pueden encajar (adjudicación en mayo, fabricación o colocación en julio), pero eso es una hipótesis nuestra. Hay que ver las actas de mayo y julio de 1811. Tampoco consta que las placas de tinta azul que quedan sean de Garrido: es el primer ceramista con nombre, no un autor atribuido.
+- González Martín dice que la Real Cédula de 1769 mandaba rotular las calles «de las poblaciones» en general. Izu y Franco Polo la limitan a las ciudades con Chancillería o Audiencia (ver abajo).
 - **Contexto legal** (Izu Belloso, *Revista de Administración Pública* 181, 2010): las Reales Cédulas de 1768-1769 mandaron numerar las casas con azulejos. La de 6-10-1768 es para Madrid, y la de 13-8-1769 la extiende a las ciudades con Chancillería o Audiencia. Izu enumera nueve (p. 269, nota 2) y **Toledo no está**. Que eso explique su retraso frente a Madrid o Sevilla es una inferencia nuestra: Izu no habla de Toledo.
-- Las normas generales posteriores son las de 1822, 1858 y la **Real Orden de 24-II-1860**, que manda poner los nombres de las calles a costa del Ayuntamiento. De ella sale el **nomenclátor oficial de Toledo**, aprobado el 22-I-1864 e impreso en la imprenta de Fando (Porres).
+- Las normas generales posteriores son las de 1822, 1858 y la **Real Orden de 24-II-1860**, que manda poner los nombres de las calles a costa del Ayuntamiento. De ella sale el **nomenclátor oficial de Toledo**, aprobado el 22-I-1864 e impreso en la imprenta de Fando (Porres). El impreso original está en el [Archivo Municipal](https://descargasarchivo.toledo.es/high.raw?attachment=NOMENCL%C3%81TOR+de+las+v%C3%ADas+p%C3%BAblicas+de+la+ciudad+de+Toledo+y+sus+arrabales,+1864.-..pdf&id=0000008053&name=00000001.original.pdf) (Fando, febrero de 1864, 28 páginas). Lo firma el alcalde Antonio Acevedo el 25-I-1864 y anuncia que se fijarán «nuevas lápidas rotulatorias» y después se rectificará la numeración. Llama **«lápidas»** a las placas de calle y **«azulejo»** a los números. Podría ser una pista para fechar las letras negras en relieve (generación 2), pero no describe el material ni la letra.
 
 ### Detalles útiles para el relato
 - Los azulejos siguen el **uso popular**, no siempre el nombre oficial. Ejemplo de Porres: los azulejos dicen «Alfileritos», el nombre oficial es Refugio y el nomenclátor de 1864 la llamaba «calle de Moreto».
@@ -113,7 +116,7 @@ José Aguado publicó en 1977 un azulejo de principios del XIX, cuadrado y con l
 
 ### Archivo
 - **Archivo Municipal de Toledo** (calle Trinidad, 9; 925 330 484; archivo@toledo.es; de lunes a viernes, de 9 a 14 h). Qué pedir en los libros de acuerdos:
-  - el acuerdo del **1-VII-1811** y su presupuesto;
+  - las sesiones del **5, 30 y 31-V-1811** (adjudicación a José Antonio Garrido) y el acuerdo del **1-VII-1811**, con sus presupuestos;
   - **1793-1800**;
   - **1858-1864** (nomenclátor);
   - **años 40** (reposiciones de la posguerra);
@@ -142,6 +145,8 @@ José Aguado publicó en 1977 un azulejo de principios del XIX, cuadrado y con l
 ## 8. Fuentes
 
 > **Ampliación del 14-12-2026:** [Fuentes nuevas](fuentes-nuevas.md). Incluye una hipótesis que afecta a la generación 2: sus letras podrían ser de La Cartuja de Sevilla. Sin confirmar.
+>
+> **Ampliación del 15-12-2026:** fuentes encontradas por ChatGPT y comprobadas una a una (apartado 8 de [Fuentes nuevas](fuentes-nuevas.md)).
 
 > Los PDF descargados están en [fuentes-pdf](../../../01-investigacion/fuentes-pdf). Son copias de estudio: cítalas, pero no las publiques. Entre ellas hay un artículo de José y Rosalina Aguado sobre la cerámica de las Casas Consistoriales (*Archivo Secreto*).
 
@@ -149,6 +154,8 @@ José Aguado publicó en 1977 un azulejo de principios del XIX, cuadrado y con l
 - Porres Martín-Cleto, J. *Toledo y sus calles. Notas para un callejero toledano*. RABACHT. https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1742/toledo-y-sus-calles-notas-para-un-callejero-toledano.pdf
 - Del Cerro Malagón, R. *La calle y el agua en el Toledo del siglo XIX*. IPIET, 1995. https://www.toledo.es/wp-content/uploads/Ahedo/OTROS%20TEXTOS%20DE%20INTER%C3%89S/1995%20-%20La%20calle%20y%20el%20agua%20en%20el%20Toledo%20del%20siglo%20XIX%20por%20Rafael%20del%20Cerro%20Malag%C3%B3n.pdf
 - Franco Polo, N. M.ª. «Los azulejos de nombres de calles y numeraciones de casas de Cáceres fabricados en el siglo XVIII». *NORBA Revista de Arte* XXXV, 2015. https://dialnet.unirioja.es/descarga/articulo/5511896.pdf
+- González Martín, J. «Azulejos de propios o de censo». *Crónica Mozárabe* 106, septiembre de 2023, pp. 16-17. https://www.mozarabesdetoledo.es/Cr%C3%B3nicaMoz%C3%A1rabe_106.pdf
+- Ayuntamiento de Toledo. *Nomenclátor de las vías públicas de la ciudad de Toledo y sus arrabales*. Imprenta de Fando, 1864. https://descargasarchivo.toledo.es/high.raw?attachment=NOMENCL%C3%81TOR+de+las+v%C3%ADas+p%C3%BAblicas+de+la+ciudad+de+Toledo+y+sus+arrabales,+1864.-..pdf&id=0000008053&name=00000001.original.pdf
 - Izu Belloso, M. J. «La toponimia urbana en el Derecho español». *Revista de Administración Pública* 181, 2010. https://www.cepc.gob.es/sites/default/files/2021-12/27734miguel-jose-izu-belloso.pdf
 - Aguado Gómez, R. «El taller de cerámica Aguado de Toledo…». XXII CNHA, 2019. https://dialnet.unirioja.es/servlet/articulo?codigo=7172231
 - Diccionario Biográfico de Castilla-La Mancha: José Aguado Villalba. https://diccionariobiograficodecastillalamancha.es/biografias/jose-aguado-villalba/
@@ -264,7 +271,7 @@ Se han vuelto a comparar las citas, fechas, páginas y cifras principales de los
 
 ### Comprobado y correcto
 
-- **Libros y artículos:** Porres (pp. 139-140 y los 362 nombres de 1862), Franco Polo (1-7-1811), la moción de 1977, el discurso de José Aguado y el azulejo de la p. 82, su necrológica, el artículo de Rosalina Aguado de 2019, *Toletum* 61, *Archivo Secreto* 8 y Román Morales.
+- **Libros y artículos:** Porres (pp. 139-140 y los 362 nombres de 1862), Franco Polo (1-7-1811), González Martín (30 y 31-5-1811, Garrido), el nomenclátor de 1864 (firma y «lápidas rotulatorias»), la moción de 1977, el discurso de José Aguado y el azulejo de la p. 82, su necrológica, el artículo de Rosalina Aguado de 2019, *Toletum* 61, *Archivo Secreto* 8 y Román Morales.
 - **Webs:** el comentario de Rosalina Aguado de 2014, las biografías de Aguado, Villalba, Pedraza y Quismondo, el contrato de 2021 y los contactos de los correos.
 
 ### Sin comprobar

@@ -9,6 +9,7 @@ Ampliación del [dosier](dosier-investigacion.md). Solo se da por leído lo que 
 | Qué se sabe | Fuente | Solidez |
 |---|---|---|
 | Las tarifas de la fábrica incluían letras y números para calles y casas «desde los primeros inicios». La ficha es de una placa ovalada con el número 45 en negro, de 1878-1899, 14,5 × 18,2 cm | [Museo de Artes y Costumbres Populares de Sevilla, inv. CE48094](https://www.museosdeandalucia.es/web/museodeartesycostumbrespopularesdesevilla/catalogo-de-piezas/detalle?p_r_p_564233524_productId=50754910&p_r_p_564233524_categoryId=46947292) | Ficha de museo; no cita la tarifa concreta. En el repaso del 14-12-2026 la página rechazó el acceso |
+| La fábrica producía «letras y números para la nomenclatura y numeración de calles y casas» desde sus inicios, hasta 1930 aproximadamente. Una foto lleva el pie «Rótulos y placas. Catálogo de producción de 1896» | [Museo de Artes y Costumbres Populares de Sevilla, «La otra Cartuja»](https://www.museosdeandalucia.es/web/museodeartesycostumbrespopularesdesevilla/la-otra-cartuja) | Leído el 15-12-2026. No nombra a Pickman ni a Toledo, ni dice dónde está el catálogo. Pista encontrada por ChatGPT |
 | Sevilla encargó el nomenclátor a Pickman el 28-2-1845. Letras en relieve, negras sobre blanco, de cinco pulgadas y media. En la década de 1870 ya estaban en Cádiz, Córdoba, Extremadura y Canarias | [Justa y Rvfina](https://justayrvfina.com/acerca-del-proyecto/) | Los autores no dan signatura. La explicación de cómo se extendieron es, según ellos, «nuestra teoría» |
 | Córdoba pasó del azulejo blanco con letra azul a las letras cerámicas negras sobre blanco. Empezó en 1853 | [Román Morales, 2021, p. 252](https://storage.e.jimdo.com/file/d6518769-ef1c-4faa-8ec9-6327bfd1b649/LE-RAC-038-09%20El%20callejero%20cordob%C3%A9s%201%20Miradas....pdf) | Cita un expediente municipal de 1857. No dice qué fábrica las hizo |
 | Manila tuvo 52 rótulos del mismo tipo, de letra toscana | [Lorenzo Viray, Type History PH, 2025](https://typehistoryph.wordpress.com/2025/06/06/tuscan-letters-in-manila/) | Inventario propio. Advierte que el diseño sea sevillano no prueba que se fabricaran allí |
@@ -20,7 +21,8 @@ Ampliación del [dosier](dosier-investigacion.md). Solo se da por leído lo que 
 **Cómo comprobarlo**
 1. En la calle: comparar los rótulos del Barco y de la Trinidad con Justa y Rvfina. Medir la altura de la letra (cinco pulgadas y media son unos 13-14 cm) y mirar si cada letra va en su azulejo o en una faja entera.
 2. En el Archivo Municipal de Toledo: cuentas de rotulación de 1860-1870, buscando al proveedor.
-3. En el [Archivo Histórico Provincial de Sevilla](http://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=db6bab7e-199a-11e1-b77d-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5), que conserva documentación de la fábrica: pedidos de Toledo.
+3. Buscar el catálogo de producción de 1896 de La Cartuja y comparar sus letras con las del Barco y la Trinidad.
+4. En el [Archivo Histórico Provincial de Sevilla](http://www.juntadeandalucia.es/cultura/archivos/web_es/contenido?id=db6bab7e-199a-11e1-b77d-000ae4865a5f&idActivo=&idArchivo=d9f0f1ac-58a4-11dd-b44b-31450f5b9dd5), que conserva documentación de la fábrica: pedidos de Toledo.
 
 ## 2. Números de casa y normas
 
@@ -73,4 +75,37 @@ El artículo aporta unas sesenta fechas de cambios urbanos y cita a Del Cerro, �
 - Documentos sobre quién hizo los azulejos de 1956.
 - Estudios sobre los números de casa de Toledo.
 
-*Los PDF de Córdoba, Lisboa, la Escuela de Artes, *Archivo Secreto* 8 y *Toletum* 61 están en [fuentes-pdf](../../../01-investigacion/fuentes-pdf), como copias de estudio. El de la Escuela de Artes (Rosalina Aguado) sirve para el contexto del taller; una búsqueda de «azulejo» y «rótulo» en su texto no da resultados sobre placas de calle.*
+## 8. Fuentes encontradas por ChatGPT (15-12-2026)
+
+ChatGPT propuso estas fuentes el 14-12-2026. Aquí solo están las que se han abierto y leído. Donde no coincide con lo que dijo, manda lo que pone la fuente.
+
+### Historia
+
+| Qué | Lo que dice de verdad | Tipo de dato |
+|---|---|---|
+| [González Martín, *Crónica Mozárabe* 106, 2023, p. 16](https://www.mozarabesdetoledo.es/Cr%C3%B3nicaMoz%C3%A1rabe_106.pdf) | El 31-V-1811 la obra de los azulejos de calle y número se da al alfarero José Antonio Garrido, a tres reales y tres cuartos de real. Sin nota de fuente. Choca con la fecha de Franco Polo (1-VII-1811): ver el [dosier](dosier-investigacion.md) | 1. Publicación, sin cita del documento |
+| [*Nomenclátor* de 1864](https://descargasarchivo.toledo.es/high.raw?attachment=NOMENCL%C3%81TOR+de+las+v%C3%ADas+p%C3%BAblicas+de+la+ciudad+de+Toledo+y+sus+arrabales,+1864.-..pdf&id=0000008053&name=00000001.original.pdf) | Firmado por Antonio Acevedo el 25-I-1864. Anuncia «nuevas lápidas rotulatorias» y la renumeración. Trae los nombres oficiales de las calles: sirve para fechar placas por el nombre que llevan | 1. Documento de archivo |
+| Franco Polo, *NORBA* XXXV, 2015, pp. 106-107 | Compara ciudades en el texto, no en una tabla: Sevilla 1770; Valladolid, orden de 16-XI-1770; Barcelona desde 1770; Jerez, encargo en 1776 y colocación hacia 1787; Palma, encargo en 1796 y colocación en 1797; Toledo, 1-VII-1811 | 1. Publicación académica |
+| [Museo de Artes y Costumbres Populares de Sevilla, «La otra Cartuja»](https://www.museosdeandalucia.es/web/museodeartesycostumbrespopularesdesevilla/la-otra-cartuja) | Ver el apartado 1. ChatGPT decía que era de las primeras actividades industriales; la página solo dice que estaba en las tarifas «desde los primeros inicios» | 1. Publicación de museo |
+
+### Método tipográfico
+
+| Qué | Para qué sirve |
+|---|---|
+| R. Olocco y M. Patanè, [*Designing type revivals*](https://www.designingtyperevivals.com/), 2022 | Método para pasar un modelo histórico a tipografía |
+| P. Shaw, [*Revival Type*](https://yalebooks.yale.edu/book/9780300219296/revival-type/), Yale, 2017 | Revivals a partir de inscripciones, manuales caligráficos, carteles y cubiertas |
+| É. Lebedenco y R. Neder, [«The fundamentals of type revival»](https://doi.org/10.29147/2526-1789.DAT.2016v1i1p52-70), *DAT Journal* 1, 2016, pp. 52-70 | Límites y grados de fidelidad de un revival |
+| Type-Ø-Tones, [Eixample Collection](https://type-o-tones.com/news/eixample-collection-from-street-signage-to-typography), 2022 | Tres familias (Villa, Glaces, Dip) sacadas de rótulos distintos del Eixample. Precedente de una colección con varios modelos, no un solo alfabeto. Leída la nota de presentación; no nombra a los diseñadores |
+| Typotheque, [History](https://assets.typotheque.com/assets/pdfspecimens/history_info.pdf) (Peter Biľak) | 21 capas sobre un esqueleto de capitales romanas. Ejemplo de usar la historia como estructura de la familia |
+| L. Spencer, [«Type revival for film & TV»](https://www.alphabettes.org/type-revival-for-film-tv/), Alphabettes, 2023 | Letras del metro de Nueva York para una serie: junta varias fotos para cada letra y usa alternativas contextuales para que no se repitan iguales |
+
+### Ideas de diseño que propone (para discutir, no decididas)
+
+- **Cuatro grados de intervención** por carácter: facsímil, restauración, sistematización e interpretación. Dejar escrito cuál recibe cada letra.
+- **Tipos de irregularidad:** de estructura (conservar), de gesto (conservar en parte), de material (decidir), de accidente o desgaste (documentar y restaurar) y de la foto (corregir antes de medir).
+- **OpenType:** alternativas contextuales (`calt`), variantes a elegir (`salt`), un juego estilístico por generación o taller (`ss01`-`ss20`) y ligaduras históricas (`dlig`). Aviso suyo que compartimos: no mezclar letras de épocas distintas si el resultado es una rotulación que nunca existió.
+- **Tres conceptos nuevos:** «La letra del Ayuntamiento», «Entre la mano y el molde» y «Biografía de una letra». El segundo encaja con la hipótesis de La Cartuja.
+
+*Las imágenes que acompañaban la respuesta de ChatGPT son de blogs y webs ajenas: no se guardan ni se usan.*
+
+*Los PDF de Córdoba, Lisboa, la Escuela de Artes, *Archivo Secreto* 8, *Toletum* 61, *Crónica Mozárabe* 106 y el nomenclátor de 1864 están en [fuentes-pdf](../../../01-investigacion/fuentes-pdf), como copias de estudio. El de la Escuela de Artes (Rosalina Aguado) sirve para el contexto del taller; una búsqueda de «azulejo» y «rótulo» en su texto no da resultados sobre placas de calle.*

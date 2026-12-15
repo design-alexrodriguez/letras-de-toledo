@@ -24,7 +24,7 @@ Me llamo [nombre] y trabajo en diseño gráfico. Estoy preparando un proyecto pe
 He leído a Julio Porres y a Rafael del Cerro, pero me faltan los documentos municipales. ¿Podrían decirme si conservan algo sobre estos puntos?
 
 1. **La sustitución de las placas metálicas por azulejos en 1956**, que menciona Porres: expediente, acuerdo o factura donde conste quién los hizo. Es lo que más me interesa.
-2. **El acuerdo del 1 de julio de 1811** sobre la colocación de azulejos en las calles. Lo cita Nuria Franco Polo a partir de Fernando Jiménez de Gregorio (1984, p. 61).
+2. **Los acuerdos de 1811** sobre los azulejos de las calles y los números de las casas. Nuria Franco Polo, a partir de Fernando Jiménez de Gregorio (1984, p. 61), da el 1 de julio. Jesús González Martín (*Crónica Mozárabe*, 2023) habla de las sesiones del 30 y 31 de mayo, en las que la obra se dio al alfarero José Antonio Garrido. Me interesan las actas de esos días y, si existen, los presupuestos o pagos.
 3. **El encargo de rotulación de calles al taller Aguado**, en los años 40 o 50. Su hija, Rosalina Aguado, da las dos fechas en textos distintos.
 4. **El nomenclátor de 1864** y la rotulación de esos años, incluidas las cuentas o el proveedor de las placas.
 5. **La numeración de casas de 1955**, con águila bicéfala, del taller de Vicente Quismondo: expediente, encargo o factura, y si el mismo encargo incluía las placas de calle.
