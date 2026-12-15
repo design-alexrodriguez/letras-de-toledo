@@ -6,8 +6,8 @@
   "paginas": {}
  },
  "01-investigacion/dosier-investigacion.md": {
-  "texto": "d34978bd09eff1f4ba58c9beb33e194a2845ac3e2aba596918388b0182d74554",
-  "word": "e141fa1abaaad7ed9f8717e846d6d2190a30ad3cceafe7ab6588b953ba33e192",
+  "texto": "bdfe7336547a2027cac3dccbc77b59ddd7f48ee7bdb7a332808912bb3e67b7f8",
+  "word": "0e574404be4924ce4953d5e8061f302f556a56458db104233cbcae9bdc8d1610",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {
    "m_1_la_idea_en_una_frase_f3f7c": 1,
@@ -108,24 +108,16 @@
   }
  },
  "04-fotos-archivo/fotos-archivo.md": {
-  "texto": "b5ab95ab030ce756e29e41960b48401744e56a918c8bbed23020b02247dca5db",
-  "word": "9a55678dfd3077f960ae097e00325f114ab40fb7ad167a6974585b5e0c4c6af1",
+  "texto": "3813c891c7c48fb1e636b139ce91750535fdd63d8d293819995bbef0c0b90bf5",
+  "word": "52836fd16a6bf9585ab85d6d1c2deaa29aa516be2b2feca95f81e176a031f541",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {}
  },
  "04-fotos-archivo/portadas-1980.md": {
-  "texto": "68a0f09b55f4106889ff982f5224499fdc6ebbbafccff59669fb08d9f1c7fb27",
-  "word": "f46a0136bafdd654612cfec0380c890405177639994c98360771cc8e2598d04b",
+  "texto": "7016b262b4e00ca50100a4c3f6e917d122e32f7c51dd208940b01777dc0f66e3",
+  "word": "44a35fca07859a5cb70d3169c2131b5e3234143b44e3bc1e89dd75b729cae208",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
-  "paginas": {
-   "m_lo_esencial_a16c7": 1,
-   "m_el_modelo_de_numero_con_aguila_67571": 1,
-   "m_la_placa_de_calle_callejon_de__352c4": 5,
-   "m_placas_de_seguros_8ea8c": 5,
-   "m_otros_rotulos_0e4cd": 7,
-   "m_uso_0f632": 7,
-   "m_sin_ver_9_425df": 7
-  }
+  "paginas": {}
  },
  "05-correos/correos.md": {
   "texto": "c07e44536104fcf21b7289073792ab7ab9277bc64413a91f420baa955894f80e",

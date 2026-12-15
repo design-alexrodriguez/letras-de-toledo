@@ -2,16 +2,16 @@
 
 Archivo Municipal de Toledo, 0000011425 a 0000011573: 149 fotos de puertas, por calle y número. La ficha dice que las donó su autor, Vicente López Ballesteros, y que «se datan hacia 1980». Consulta: 14-12-2026 y 15-12-2026.
 
-**He mirado 140 de 149.** El 14-12-2026 vi 111; las otras 38 dieron 403. El 15-12-2026 se reintentó con el mismo script: bajaron 29 y 9 dieron error 502 (un error del servidor, no un bloqueo), dos veces cada una. No se ha vuelto a intentar. Las 9 están listadas al final.
+**He mirado las 149.** El 14-12-2026 vi 111; las otras 38 dieron 403. El 15-12-2026 se reintentó con el mismo script: bajaron 29 y 9 dieron error 502 (un error del servidor, no un bloqueo). Esas 9 bajaron en un tercer intento, el mismo día.
 
 Lo que se lee aquí lo he leído yo al ampliar copias de unos 960 px. Si no se lee, lo digo.
 
 ## Lo esencial
 
-1. **La marca de los números es un águila bicéfala, no «N.º».** Antes lo había leído mal. Es el emblema de la ciudad, arriba a la izquierda. Aparece en 78 fotos.
+1. **La marca de los números es un águila bicéfala, no «N.º».** Antes lo había leído mal. Es el emblema de la ciudad, arriba a la izquierda. Aparece en 82 fotos.
 2. **Están las diez cifras, del 0 al 9, en el mismo modelo.** A las placas de calle les faltan casi todos los números: esta serie puede cubrir ese hueco, como familia aparte.
 3. **Hay una aseguradora local: «La Toledana».** Su placa lleva el águila grande y el texto en círculo. No he encontrado ninguna fuente que hable de ella.
-4. **Hay una placa de calle: la del callejón de los Dos Codos** (0000011468). Es la única en las 140 fotos vistas. Tiene la misma leyenda que una foto de blog de 2011: puede ser la misma pieza (hipótesis). Detalle abajo.
+4. **Hay una placa de calle: la del callejón de los Dos Codos** (0000011468). Es la única en las 149 fotos. Tiene la misma leyenda que una foto de blog de 2011: puede ser la misma pieza (hipótesis). Detalle abajo.
 
 ## El modelo de número con águila
 
@@ -41,7 +41,7 @@ Placa apaisada clara, filete oscuro, águila pequeña arriba a la izquierda y ci
 
 ### Todos los leídos
 
-En **31 casas** el número de la placa no coincide con el de la ficha (marcadas con ≠). No sé si cambió la numeración o si la ficha usa otra. En la calle, busca por la puerta, no por el número.
+En **32 casas** el número de la placa no coincide con el de la ficha (marcadas con ≠). No sé si cambió la numeración o si la ficha usa otra. En la calle, busca por la puerta, no por el número.
 
 | Casa (ficha) | En la placa | | Foto |
 |---|---|---|---|
@@ -116,6 +116,10 @@ En **31 casas** el número de la placa no coincide con el de la ficha (marcadas 
 | calle de San Torcuato, 8 | 8. |  | [0000011549](https://descargasarchivo.toledo.es/viewer.vm?id=0000011549) |
 | calle de Santa Isabel, 22 | 22 |  | [0000011555](https://descargasarchivo.toledo.es/viewer.vm?id=0000011555) |
 | calle de Santa Isabel, 24 | 24 |  | [0000011556](https://descargasarchivo.toledo.es/viewer.vm?id=0000011556) |
+| plaza de Santa Isabel, 2 | 2. |  | [0000011557](https://descargasarchivo.toledo.es/viewer.vm?id=0000011557) |
+| plaza de Santa Isabel, 5 | 5. En el muro, a la derecha de la puerta, no encima |  | [0000011558](https://descargasarchivo.toledo.es/viewer.vm?id=0000011558) |
+| cuesta de Santa Leocadia, 2 | 7 (no distingo el punto) | ≠ | [0000011562](https://descargasarchivo.toledo.es/viewer.vm?id=0000011562) |
+| cuesta de Santa Leocadia, 6 | 6. |  | [0000011563](https://descargasarchivo.toledo.es/viewer.vm?id=0000011563) |
 | calle de Santa Úrsula, 9 | 9. Encima, un «5» pintado dentro de un óvalo: un número anterior |  | [0000011566](https://descargasarchivo.toledo.es/viewer.vm?id=0000011566) |
 | calle de Santa Úrsula, 22 | 18 | ≠ | [0000011567](https://descargasarchivo.toledo.es/viewer.vm?id=0000011567) |
 | calle de la Sillería, 8 | 8. |  | [0000011568](https://descargasarchivo.toledo.es/viewer.vm?id=0000011568) |
@@ -132,6 +136,7 @@ En **31 casas** el número de la placa no coincide con el de la ficha (marcadas 
 - **calle de la Vida Pobre, 7** ([0000011573](https://descargasarchivo.toledo.es/viewer.vm?id=0000011573)): un «1» alto y estrecho sin águila, con letras pequeñas al pie, a la derecha, que no se leen. No coincide con la ficha.
 - **calle de Santa Úrsula, 9** ([0000011566](https://descargasarchivo.toledo.es/viewer.vm?id=0000011566)): además del «9.» con águila, un «5» pintado en un óvalo, más antiguo.
 - **calle del Pozo Amargo, 5** ([0000011515](https://descargasarchivo.toledo.es/viewer.vm?id=0000011515)) y **plaza de San Vicente, 4** ([0000011552](https://descargasarchivo.toledo.es/viewer.vm?id=0000011552)): placa con águila, pero la cifra está borrada o quemada por la luz. No se lee.
+- **calle de Santa Clara, 1** ([0000011554](https://descargasarchivo.toledo.es/viewer.vm?id=0000011554)): placa pequeña en el dintel, en sombra. Parece un «1», pero no distingo el modelo ni el águila.
 - **plaza de San Vicente, 1** ([0000011550](https://descargasarchivo.toledo.es/viewer.vm?id=0000011550)): hay una placa pequeña encima de la puerta, quemada por la luz. No se ve ni el modelo ni la cifra.
 - **plaza de San Justo, 4** ([0000011541](https://descargasarchivo.toledo.es/viewer.vm?id=0000011541)): un «15.» grande tallado o pintado en la piedra del dintel, con remates, a la derecha del escudo. Debajo hay una inscripción que no se lee entera («…AÑO…»). No es del modelo municipal. [copia](../../../04-fotos-archivo/1980ca-plaza-san-justo-4-amt-0000011541.jpg)
 
@@ -193,23 +198,12 @@ Puede haber dos más, muy gastadas, en calle de las Bulas, 23 ([0000011444](http
 - **plaza de San Vicente, 3** ([0000011551](https://descargasarchivo.toledo.es/viewer.vm?id=0000011551)): panel de azulejos con marco oscuro, a la derecha de la puerta, cortado por el borde. Es comercial: letra de remate en tres renglones y dibujos encima y debajo. Solo se adivina «…TOL…» en el último renglón; el resto no se lee.
 - **travesía de Santa María la Blanca, s/n** ([0000011564](https://descargasarchivo.toledo.es/viewer.vm?id=0000011564)): inscripción tallada en el friso de la portada, en mayúsculas romanas grandes. Está muy gastada y no se lee.
 - **calle de la Sillería, 10** ([0000011569](https://descargasarchivo.toledo.es/viewer.vm?id=0000011569)): rótulo comercial «DELEGACIÓN» en el escaparate. Moderno, sin interés para la serie.
+- **plaza de Santa Isabel, 5** ([0000011558](https://descargasarchivo.toledo.es/viewer.vm?id=0000011558)): debajo del número, una placa clara rectangular con varios renglones de letra pequeña. No se lee; no sé si es de seguros o de otro tipo.
+- **plaza de Santa Isabel, s/n** ([0000011561](https://descargasarchivo.toledo.es/viewer.vm?id=0000011561)): portada con la puerta cegada por una reja. En el dintel hay letras grandes talladas, muy gastadas. No se leen.
+- **Sin número ni rótulo a la vista:** travesía de las Gaitanas c/v a la plaza de San Vicente, 6 ([0000011553](https://descargasarchivo.toledo.es/viewer.vm?id=0000011553)), y plaza de Santa Isabel, s/n ([0000011559](https://descargasarchivo.toledo.es/viewer.vm?id=0000011559) y [0000011560](https://descargasarchivo.toledo.es/viewer.vm?id=0000011560), la segunda es un detalle de escudos de la portada).
 
 ## Uso
 
 CC BY-NC-ND 4.0. Se pueden enseñar enteras, con crédito y sin uso comercial. **No publicar recortes ni retoques sin permiso.** Las copias de esta carpeta están sin tocar.
 
 Son fotos pequeñas: valen para reconocer el modelo, no para trazar la letra. Para eso hacen falta placas reales o copias en alta.
-
-## Sin ver (9)
-
-Error 502 el 15-12-2026. Antes, 403 el 14-12-2026.
-
-- 0000011553: travesía de las Gaitanas c/v a la plaza de San Vicente, 6
-- 0000011554: calle de Santa Clara, 1
-- 0000011557: plaza de Santa Isabel, 2
-- 0000011558: plaza de Santa Isabel, 5
-- 0000011559: plaza de Santa Isabel, s/n
-- 0000011560: plaza de Santa Isabel, s/n
-- 0000011561: plaza de Santa Isabel, s/n
-- 0000011562: cuesta de Santa Leocadia, 2
-- 0000011563: cuesta de Santa Leocadia, 6
