@@ -19,7 +19,7 @@ Consulta: 14-12-2026. «Se ve» es lo que he visto yo al abrir y ampliar la imag
 | Archivo Municipal, 1964 a 1970 (0000010080 a 0000010346) | 267; 112 con calles, plazas, puertas o fachadas | **111** | 0000010087, pórtico de Santo Domingo el Real (la descarga dio 403); 155 descartadas por el título (vistas lejanas, interiores, acuarelas…) |
 | Archivo Municipal, portadas de casas, h. 1980 (0000011425 a 0000011573) | 149 | **149** | Ninguna. Las últimas 9 bajaron el 15-12-2026, tras un 403 y un 502. Detalle en [Portadas de 1980](portadas-1980.md) |
 | AHP Toledo, Casa Rodríguez (Patrimonio Digital CLM) | 454 al buscar «Toledo calle»; 319 tras filtrar | **98 imágenes**, de unas 100 fichas | unas 220 fichas filtradas |
-| Toledo Olvidado (solo como buscador) | 474 entradas listadas | 76 páginas descargadas y buscadas por texto, sin mirar sus fotos | el resto |
+| Toledo Olvidado (solo como buscador) | 474 entradas y el archivo del autor en Flickr | **474 entradas** buscadas por texto (16-12-2026) y las fotos de Flickr cuyo título nombra una placa. Detalle en [Toledo Olvidado](toledo-olvidado.md) | las fotos de las entradas, una a una |
 | Wikimedia Commons | 600 archivos listados | 0 | todos |
 
 He filtrado por palabras los títulos de las 12.094 imágenes del Archivo Municipal que hay en Europeana. Al final aparecieron 78 títulos más de calles, algunos de ellos grabados, que **no he abierto**.

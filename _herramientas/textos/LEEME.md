@@ -11,7 +11,7 @@ Todo está en esta carpeta. Para pasarlo a otro ordenador, cópiala entera.
 | **01-investigacion** | [Dosier de investigación](01-investigacion/dosier-investigacion.md), [la familia Aguado](01-investigacion/familia-aguado.md), [la familia Pedraza](01-investigacion/familia-pedraza.md), [Vicente Quismondo](01-investigacion/vicente-quismondo.md), [fuentes nuevas](01-investigacion/fuentes-nuevas.md), [la conferencia de Rosalina Aguado](01-investigacion/conferencia-rosalina-aguado-2020.md) y las fuentes en PDF |
 | **02-brief** | [Brief del proyecto](02-brief/brief.md) |
 | **03-campo** | [Kit de campo](../../03-campo/kit-de-campo.pdf) para imprimir, [inventario en Excel](../../03-campo/inventario-placas.xlsx) y `mis-fotos`, con una carpeta por zona |
-| **04-fotos-archivo** | Fotos históricas con licencia que permite usarlas, y fotos de blogs solo para consulta. Dos documentos las explican: [fotos de archivo](04-fotos-archivo/fotos-archivo.md) y [portadas de 1980](04-fotos-archivo/portadas-1980.md) |
+| **04-fotos-archivo** | Fotos históricas con licencia que permite usarlas, y fotos de blogs solo para consulta. Tres documentos las explican: [fotos de archivo](04-fotos-archivo/fotos-archivo.md), [portadas de 1980](04-fotos-archivo/portadas-1980.md) y [placas en Toledo Olvidado](04-fotos-archivo/toledo-olvidado.md) |
 | **05-correos** | [Correos para enviar](05-correos/correos.md) y contactos |
 | **06-tipografia** | [Lámina de análisis en blanco](../../06-tipografia/analisis/lamina-en-blanco.pdf), para comparar la misma letra en varias placas. Aquí irán también los vectores y la fuente |
 | **07-especimen** | Vacía: aquí irá la maquetación |

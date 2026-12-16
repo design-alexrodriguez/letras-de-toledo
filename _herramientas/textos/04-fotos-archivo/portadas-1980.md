@@ -21,6 +21,8 @@ Placa apaisada clara, filete oscuro, águila pequeña arriba a la izquierda y ci
 
 ### Las mejores para dibujar cada cifra
 
+Con estas fotos está hecha la [lámina de las cifras](../../../04-fotos-archivo/referencia-blogs-no-publicar/lamina-cifras-1980.pdf): 17 cifras de 14 placas, del 0 al 9. Falta la de Abdón de Paz, 7, porque la placa es demasiado pequeña en la foto. La lámina recorta las fotos, así que es solo para estudio: no se publica.
+
 | Cifra | Se lee | Casa (ficha) | Foto | Copia |
 |---|---|---|---|---|
 | **0** | 10 | calle del Nuncio Viejo, 10 | [0000011491](https://descargasarchivo.toledo.es/viewer.vm?id=0000011491) | [copia](../../../04-fotos-archivo/1980ca-calle-nuncio-viejo-10-amt-0000011491.jpg) |

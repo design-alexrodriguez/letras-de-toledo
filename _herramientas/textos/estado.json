@@ -108,14 +108,14 @@
   }
  },
  "04-fotos-archivo/fotos-archivo.md": {
-  "texto": "3813c891c7c48fb1e636b139ce91750535fdd63d8d293819995bbef0c0b90bf5",
-  "word": "52836fd16a6bf9585ab85d6d1c2deaa29aa516be2b2feca95f81e176a031f541",
+  "texto": "7b65f02ea973039d020206bf31bad553f498a3d83b95c8cbc2025197bb5a3a82",
+  "word": "3ba2a718e3fdf551ac8b65d39082400ff44a763f907a6f7b6cd60ce3a9d0776f",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {}
  },
  "04-fotos-archivo/portadas-1980.md": {
-  "texto": "7016b262b4e00ca50100a4c3f6e917d122e32f7c51dd208940b01777dc0f66e3",
-  "word": "44a35fca07859a5cb70d3169c2131b5e3234143b44e3bc1e89dd75b729cae208",
+  "texto": "14b2defed0a7b227f4389c252f296b3becb8f53d6d2e6151b8ab6246e1e8c110",
+  "word": "4ae830af2d322facca23a12cb30ece31f0f328dfd6a1e7e5424073f8363e5063",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {}
  },
@@ -126,14 +126,20 @@
   "paginas": {}
  },
  "LEEME.md": {
-  "texto": "855723029d25b5b082130d1fcc56805bcde719133a579bbc9143c07fb64c8f69",
-  "word": "ecfb524d0c35d779399bb29391c30d54c8edd38641884f82512572aadca94d3d",
+  "texto": "b701fb5f8c2ec1e013cb8fce40e9a3422ecde54eb93178f47a6052622a2e7c9f",
+  "word": "e1ddea2d7e36bd3a9fe9ef5517599e6577b6094421865763bafb4d9759ac610d",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {}
  },
  "08-chatgpt/instrucciones-chatgpt.md": {
   "texto": "01b893eba58d7230e94c9b2d38a777e75e0495fb4a5be1be2cbf9ce98ebaca98",
   "word": "698d9b2898ee52b15a705b385e6917f1e62faa6187fa2039c6b7daa6f8c5751c",
+  "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
+  "paginas": {}
+ },
+ "04-fotos-archivo/toledo-olvidado.md": {
+  "texto": "04fe4813b12c71c08d1ac7454d654de4042885ed5197df78d7a1462f54ee1468",
+  "word": "761ed8661ae85a8fb4db955116c46f95d82cde9761ebc7df859ff12f2b5043f2",
   "motor": "3b8a941f14468f9abefd7e064b09df990b8309355f1032a0aed1a724ee6d2274",
   "paginas": {}
  }
